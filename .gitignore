@@ -1,0 +1,22 @@
+# Full dataset files fetched by scripts/download_data.py (~606 MB).
+# The committed excerpts under data/samples/ are tracked.
+data/raw/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+env/
+
+.DS_Store
+.idea/
+.vscode/

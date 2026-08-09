@@ -1,0 +1,25 @@
+The MDTA dataset — including the JSONL domain files hosted at
+https://huggingface.co/datasets/nsp909/MDTA and the excerpt files under
+data/samples/ in this repository — is released under the
+
+    Creative Commons Attribution-ShareAlike 4.0 International
+    (CC BY-SA 4.0)
+
+license. Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This matches the license of the upstream HC3 dataset
+(https://huggingface.co/datasets/Hello-SimpleAI/HC3), from which MDTA's
+questions and human answers are derived.
+
+Any redistribution or derivative work must remain under CC BY-SA 4.0 and must
+provide attribution to both MDTA and HC3:
+
+  Narayanasamy, P., Agrawal, S., Faber, K., & Alam, F. F. (2026). Beyond
+  Perplexity: Character Distribution Signatures and the MDTA Benchmark for AI
+  Text Detection. arXiv:2605.01647.
+
+  Guo, B., et al. (2023). How Close is ChatGPT to Human Experts? Comparison
+  Corpus, Evaluation, and Detection. arXiv:2301.07597.
+
+The source code in this repository is licensed separately under the MIT
+license; see LICENSE.

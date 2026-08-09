@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use MDTA, please cite the paper below."
+title: "MDTA: Models, Domains, Temperatures, and Adversaries"
+abstract: >-
+  A benchmark for AI-generated text detection pairing human-written and
+  LLM-generated answers across five domains, four open-weights models, and
+  three sampling temperatures, with three adversarial paraphrase conditions
+  including constrained letter-avoidance rewrites.
+authors:
+  - family-names: Narayanasamy
+    given-names: Priyadarshan
+  - family-names: Agrawal
+    given-names: Swastik
+  - family-names: Faber
+    given-names: Klint
+  - family-names: Alam
+    given-names: Fardina Fathmiul
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/NSP909/LDS"
+url: "https://huggingface.co/datasets/nsp909/MDTA"
+keywords:
+  - ai-generated-text
+  - machine-generated-text-detection
+  - adversarial
+  - benchmark
+preferred-citation:
+  type: article
+  title: >-
+    Beyond Perplexity: Character Distribution Signatures and the MDTA
+    Benchmark for AI Text Detection
+  authors:
+    - family-names: Narayanasamy
+      given-names: Priyadarshan
+    - family-names: Agrawal
+      given-names: Swastik
+    - family-names: Faber
+      given-names: Klint
+    - family-names: Alam
+      given-names: Fardina Fathmiul
+  year: 2026
+  journal: arXiv
+  url: "https://arxiv.org/abs/2605.01647"
